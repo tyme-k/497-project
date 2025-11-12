@@ -1,0 +1,23 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../Downloads/zenith-works/client"
+		},
+		{
+			"path": "../../Downloads/zenith-works/netlify"
+		},
+		{
+			"path": "../../Downloads/zenith-works/public"
+		},
+		{
+			"path": "../../Downloads/zenith-works/server"
+		},
+		{
+			"path": "../../Downloads/zenith-works/shared"
+		}
+	],
+	"settings": {}
+}
